@@ -1,6 +1,6 @@
 # CloseFlow — Financial month-end close demonstration
 
-A private, AI-assisted portfolio demonstration of financial workflow orchestration, using entirely synthetic ledgers and simulated notifications. This is not a reproduction of an employer system, actual financial data, an accounting product, or proof of unaided authorship. It has no connection to any ERP or external messaging service.
+An AI-assisted portfolio demonstration of financial workflow orchestration, using entirely synthetic ledgers and simulated notifications. This is not a reproduction of an employer system, actual financial data, an accounting product, or proof of unaided authorship. It has no connection to any ERP or external messaging service.
 
 ## Run locally
 Requires .NET 10 SDK. From repository root:
